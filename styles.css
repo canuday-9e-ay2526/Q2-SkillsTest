@@ -1,0 +1,17 @@
+.hero {
+    text-align: center;
+    color: white;
+    background-color: rgba(13, 13, 13, 0.5) 
+ 
+}
+body {
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal; 
+    background-image: url(OBMCGH.jpg)
+    }
+
+    form {
+        background: rgba(13, 13, 13, 0.1) 
+      }
